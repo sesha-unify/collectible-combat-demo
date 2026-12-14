@@ -1,6 +1,7 @@
-# Collectible Combat — live demo
+# Velocity Havoc — web demo
 
-Compiled web build of the Collectible Combat proof of concept.
-Play it at https://sesha-unify.github.io/collectible-combat-demo/
+Compiled player demo: https://sesha-unify.github.io/collectible-combat-demo/
 
-Car models: Kenney Car Kit (CC0). Everything else is generated in code.
+Build: `0.4.8-26-entry-fix-web`, including the bounded festival-entry loader.
+
+Car models: Kenney Car Kit (CC0). Additional content is generated in code.

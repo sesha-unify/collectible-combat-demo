@@ -321,6 +321,46 @@
       }
     ]
   },
+  "TerrainMobile": {
+    "name": "TerrainMobile",
+    "framework_varying_schema": 2,
+    "domain": "surface",
+    "shading_model": "lit",
+    "blending": "opaque",
+    "culling": "back",
+    "uniform_block": "MaterialParams",
+    "parameters": [],
+    "samplers": [
+      {
+        "name": "grass_albedo",
+        "type": "sampler2D",
+        "hint": {
+          "kind": "default_white"
+        }
+      },
+      {
+        "name": "dirt_albedo",
+        "type": "sampler2D",
+        "hint": {
+          "kind": "default_white"
+        }
+      },
+      {
+        "name": "rock_albedo",
+        "type": "sampler2D",
+        "hint": {
+          "kind": "default_white"
+        }
+      },
+      {
+        "name": "sand_albedo",
+        "type": "sampler2D",
+        "hint": {
+          "kind": "default_white"
+        }
+      }
+    ]
+  },
   "SeaSurface": {
     "name": "SeaSurface",
     "framework_varying_schema": 2,

@@ -1,11 +1,11 @@
 {
-    "name": "collectible_combat",
-    "short_name": "collectible_combat",
+    "name": "Velocity Havoc",
+    "short_name": "Velocity Havoc",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0B1722",
+    "theme_color": "#0B1722",
+    "description": "Race, stunt and survive in a connected driving world.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -1,0 +1,8 @@
+{
+  "build_label": "0.4.8-26-entry-fix-web",
+  "base_commit": "a7dfd29ada2141076ce8db66c0ad3584bb89eb38",
+  "includes_local_entry_fix": true,
+  "patch_sha256": "cd023ce085688ac4cad528613c588c96ffa822721bbe9a9a2f35e5e22dc9f6bf",
+  "base_href": "/collectible-combat-demo/",
+  "tests_passed": 362
+}

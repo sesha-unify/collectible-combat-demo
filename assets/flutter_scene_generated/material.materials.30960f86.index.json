@@ -17,6 +17,10 @@
       "entryName": "TerrainSplat",
       "source": "assets/materials/terrain.fmat"
     },
+    "TerrainMobile": {
+      "entryName": "TerrainMobile",
+      "source": "assets/materials/terrain_mobile.fmat"
+    },
     "SeaSurface": {
       "entryName": "SeaSurface",
       "source": "assets/materials/water.fmat"
