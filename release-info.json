@@ -1,6 +1,6 @@
 {
-  "build_label": "0.5.5-54-demo",
-  "base_commit": "49089b2727b11eb54d91d8aa697c2e6b8ed20052",
+  "build_label": "0.5.5-55-demo",
+  "base_commit": "aac2e8e83f9a2a9bbecf63b600e93e754c78810d",
   "boots_into": "studio",
   "base_href": "/collectible-combat-demo/",
   "tests_passed": 370

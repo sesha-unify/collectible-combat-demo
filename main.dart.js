@@ -45747,7 +45747,7 @@ case 1:return A.A(p.at(-1),r)}})
 return A.C($async$afb,r)},
 b_j(a){$.ok.push(a)
 if($.ok.length>12)B.b.ik($.ok,0)},
-b64(){return"Velocity Havoc 0.5.5-54-demo\nPrevious Android process exits:\n"+$.b_i+"\n\nRecent engine frames:\n"+B.b.bo($.ok,"\n")+"\n\nControlled render test:\n"+B.b.bo($.yC,"\n")},
+b64(){return"Velocity Havoc 0.5.5-55-demo\nPrevious Android process exits:\n"+$.b_i+"\n\nRecent engine frames:\n"+B.b.bo($.ok,"\n")+"\n\nControlled render test:\n"+B.b.bo($.yC,"\n")},
 a9S(a){var s,r,q,p,o,n=A.a([],t.Gt)
 for(s=a.length,r=0;r<s;r+=2){q=a[r]
 p=a[r+1]
@@ -80074,9 +80074,9 @@ a5===$&&A.c()
 A.DU(f,a3,g.f,a5)}else{a3=f
 a3.dy=A.bxY(g.f)
 a3.V()
-a3.id=0.35
+a3.id=0
 a3.V()
-a3.k1=0.52
+a3.k1=0.88
 a3.V()}c=g.pe(f)
 a3=j
 a5=g.d
@@ -83632,7 +83632,7 @@ q=q.at=!0
 B.b.K($.yC)
 s=r.Q
 if(A.b5()!==B.I)q=A.b5()===B.G
-A.om("STUNT_RENDER_TEST frozen=true scale="+A.q(s)+" mobile="+q+" build=0.5.5-54-demo")
+A.om("STUNT_RENDER_TEST frozen=true scale="+A.q(s)+" mobile="+q+" build=0.5.5-55-demo")
 r.gne().e7()},
 BG(){var s=0,r=A.D(t.H),q,p=this,o,n,m,l
 var $async$BG=A.E(function(a,b){if(a===1)return A.A(b,r)
