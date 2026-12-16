@@ -2,7 +2,7 @@
 
 Compiled player demo: https://sesha-unify.github.io/collectible-combat-demo/
 
-Build: `0.6.0-60-demo`. Opens directly in the collector's studio.
+Build: `0.6.1-61-demo`. Opens directly in the collector's studio.
 
 The studio shows one lit case of nine castings at a time, paged through the
 whole collection. The case is fitted to the frame it is drawn in, so a tablet
