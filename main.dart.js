@@ -45747,7 +45747,7 @@ case 1:return A.A(p.at(-1),r)}})
 return A.C($async$afb,r)},
 b_j(a){$.ok.push(a)
 if($.ok.length>12)B.b.ik($.ok,0)},
-b64(){return"Velocity Havoc 0.5.5-52-demo\nPrevious Android process exits:\n"+$.b_i+"\n\nRecent engine frames:\n"+B.b.bo($.ok,"\n")+"\n\nControlled render test:\n"+B.b.bo($.yC,"\n")},
+b64(){return"Velocity Havoc 0.5.5-53-demo\nPrevious Android process exits:\n"+$.b_i+"\n\nRecent engine frames:\n"+B.b.bo($.ok,"\n")+"\n\nControlled render test:\n"+B.b.bo($.yC,"\n")},
 a9S(a){var s,r,q,p,o,n=A.a([],t.Gt)
 for(s=a.length,r=0;r<s;r+=2){q=a[r]
 p=a[r+1]
@@ -80811,7 +80811,7 @@ return new A.U(Math.max(s*0.3,s-p-o*n)/s,(o-p)/2/s)},
 TS(a){var s,r,q=new A.aLW(a)
 q.$1(-2.29)
 q.$1(2.29)
-s=A.EH(!0,A.J(16774372).ga2(),0.14,3,4.6,26,3.4,"decor.cabinetPelmet",0.06)
+s=A.EH(!0,A.J(16774372).ga2(),0.14,2.2,4.6,11,1.9,"decor.cabinetPelmet",0.06)
 q=$.iY
 r=new A.b(new Float32Array(3))
 r.p(0,0.5+q*0.64+0.1,-4.83)
@@ -83632,7 +83632,7 @@ q=q.at=!0
 B.b.K($.yC)
 s=r.Q
 if(A.b5()!==B.I)q=A.b5()===B.G
-A.om("STUNT_RENDER_TEST frozen=true scale="+A.q(s)+" mobile="+q+" build=0.5.5-52-demo")
+A.om("STUNT_RENDER_TEST frozen=true scale="+A.q(s)+" mobile="+q+" build=0.5.5-53-demo")
 r.gne().e7()},
 BG(){var s=0,r=A.D(t.H),q,p=this,o,n,m,l
 var $async$BG=A.E(function(a,b){if(a===1)return A.A(b,r)
